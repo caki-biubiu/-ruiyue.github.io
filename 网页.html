@@ -1,0 +1,195 @@
+<!DOCTYPE html>  
+<html lang="zh-CN">  
+<head>  <!--头部开始，用来放置元数据、标题、样式等不会直接显示在页面上的内容-->
+
+<meta charset="utf-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1" /><!-- 响应式布局相关：让页面宽度等于设备宽度，并且初始缩放比例为 1。-->
+<title>康文昌的在线HTML 教学小工具</title>
+</head>  <!-- 结束 <head> 部分-->
+
+<body>  <!-- 主体开始，页面上真正可见的内容都放在这里-->
+
+<body style="background-color:green;margin:0">
+
+<tr>
+<td colspan="2" style="background color=yellow;">
+<h1 style="text-align:center;">一坨神明的网页</h1>
+<h4 style="text-align:center;font-family:arial;color:red;font-size:20px;">------记录。</h4> <!-- 居中 字体 颜色 大小-->
+</td>
+</tr> 
+
+<tr>
+<td style="background-color:#FFD700;width:100px;">  
+<b>菜单</b><br> 
+ <form action="">
+<select name="动漫">
+<option value="少女乐队">少女乐队</option>
+<option value="悬疑推理">悬疑推理</option>
+<option value="热血冒险">热血冒险</option>
+<option value="治愈搞笑">治愈搞笑</option>
+</select>
+</form>
+
+<form action="">
+<select name="小说">
+<option value="校园">校园</option>
+<option value="无限流">无限流</option>
+<option value="刑侦">刑侦</option>
+<option value="玄学灵异">玄学灵异</option>
+</select>
+</form>
+</td>
+
+<td style="background-color:#eeeeee;height:200px;width:400px;">
+
+  <style>
+  /* 1️⃣ 整块容器 */
+  .flex-box {
+    display: flex;              /* 开启 flex 布局 */
+    flex-wrap: wrap;            /* 空间不足自动换行 */
+    gap: 24px;                  /* 栏与栏之间的间距 */
+    justify-content: center;    /* 水平居中整排 */
+    padding: 20px;
+  }
+
+  /* 2️⃣ 单个板块卡片 */
+  .card {
+    flex: 1 1 250px;            /* 伸展 1 收缩 1 基础宽 250px */
+    max-width: 320px;           /* 最大宽度，防止过宽 */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+    background: #fff;
+    transition: .3s;
+  }
+  .card:hover {
+    transform: translateY(-4px); /* 悬停上浮 */
+    box-shadow: 0 6px 16px rgba(0,0,0,.2);
+  }
+
+  .card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;          /* 图片裁切不变形 */
+  }
+
+  .card-body {
+    padding: 16px 20px;
+  }
+  .card-body h3{margin: 0 0 8px;}
+  .card-body p {margin: 0;color:#666;font-size:14px;}
+</style>
+</head>
+<body>
+
+<div class="flex-box">
+  <a href="page2.html" class="card">
+    <img src="https://ts3.tc.mm.bing.net/th/id/OIP-C.crS6RFN-ZeXRFMeiJA1cdwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="bangdream">
+    <div class="card-body">
+      <h3>BanG Dream!</h3>
+      <p>现实与梦想，挣扎与重塑</p>
+    </div>
+  </a>
+
+  <a href="page1.html" class="card">
+    <img src="https://i2.hdslb.com/bfs/article/0aaa2001a3106660bb1e46a010db1f320bcccc3a.jpg@1192w.avif" alt="孤独摇滚">
+    <div class="card-body">
+      <h3>孤独摇滚</h3>
+      <p>社恐+天使+“人渣”+现充（少女乐队求生实录）</p>
+    </div>
+  </a>
+
+  <a href="page2.html" class="card">
+    <img src="https://c-ssl.duitang.com/uploads/item/201508/26/20150826002251_hNyBA.jpeg" alt="轻音少女">
+    <div class="card-body">
+      <h3>轻音少女</h3>
+      <p>放学后茶话会?大喊(K——ON)</p>
+    </div>
+  </a>
+
+  <a href="page3.html" class="card">
+    <img src="https://ts1.tc.mm.bing.net/th/id/R-C.76c4e162e0ca642f031b14e9bc866310?rik=4BkNzbokmegKUg&riu=http%3a%2f%2fimg.dmrenwu.com%2fimg%2f2024%2fThemeImage%2f20240516%2f6240678f3b7542508968696731fa03fd.png&ehk=ISKiSPZldr3tQG7PSukReqsgsCOs8QFOcOySKoV2ubM%3d&risl=&pid=ImgRaw&r=0" alt="少女乐队的呐喊">
+    <div class="card-body">
+      <h3>GIRLS BAND CRY</h3>
+      <p>即使喉咙嘶哑，也要大声呐喊</p>
+    </div>
+  </a>
+</div>
+
+<style>
+  .guestbook{max-width:480px;margin:40px auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.1);}
+  input,textarea{width:100%;box-sizing:border-box;padding:8px;margin-top:6px;border:1px solid #ccc;border-radius:4px;}
+  button{padding:8px 16px;margin-top:8px;border:0;background:#007bff;color:#fff;border-radius:4px;cursor:pointer;}
+  button:hover{background:#0069d9;}
+  #list{margin-top:20px;}
+  .msg{border-bottom:1px solid #eee;padding:10px 0;font-size:14px;}
+  .msg:last-child{border-bottom:none;}
+  .msg time{color:#999;font-size:12px;}
+</style>
+</head>
+<body>
+
+<div class="guestbook">
+  <h3 style="text-align:center;margin-top:0;">留言板（存在浏览器本地）</h3>
+
+  <input id="nick" placeholder="昵称">
+  <textarea id="cont" rows="3" placeholder="留言内容..."></textarea>
+  <button onclick="addMsg()">发表</button>
+
+  <div id="list">加载中...</div>
+</div>
+
+<script>
+// 统一 key
+const KEY = 'localGuestbook';
+
+// 读取本地数据
+function load(){
+  const data = JSON.parse(localStorage.getItem(KEY) || '[]');
+  const box  = document.getElementById('list');
+  box.innerHTML = '';
+  data.forEach(m=>{
+    const div = document.createElement('div');
+    div.className = 'msg';
+    div.innerHTML = `<b>${m.nick}</b> <time>${m.time}</time><br>${m.content}`;
+    box.appendChild(div);
+  });
+}
+
+// 写入本地数据
+function addMsg(){
+  const nick = document.getElementById('nick').value.trim();
+  const cont = document.getElementById('cont').value.trim();
+  if(!nick || !cont){ alert('请写全'); return; }
+
+  const data = JSON.parse(localStorage.getItem(KEY) || '[]');
+  data.unshift({
+    nick,
+    content: cont,
+    time: new Date().toLocaleString()
+  });
+  localStorage.setItem(KEY, JSON.stringify(data));
+
+  document.getElementById('cont').value='';
+  load();
+}
+
+// 页面打开就加载
+load();
+</script>
+</td>
+</tr>
+</body>
+</html>
+
+<tr>
+<td colspan="2" style="background-color:#FFA500;text-align:center;">
+<a href="about.html" style="display:block; padding:20px; background:#eee; text-decoration:none;">
+  <h2>关于我们</h2>
+  <p>点这里了解更多 →</p>
+</a>
+</tr>
+</table>
+   
+  </body>  <!-- 主体结束-->
+</html>  <!--整个 HTML 文档结束 -->
